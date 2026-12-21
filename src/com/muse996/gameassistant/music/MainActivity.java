@@ -179,7 +179,7 @@ public class MainActivity extends Activity {
         root.setPadding(dp(20), dp(28), dp(20), dp(20));
 
         TextView title = new TextView(this);
-        title.setText("游戏助手音乐卡片");
+        title.setText("游戏助手音频接管");
         title.setTextColor(TEXT);
         title.setTextSize(24);
         root.addView(title);

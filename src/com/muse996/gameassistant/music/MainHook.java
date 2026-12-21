@@ -14,7 +14,7 @@ import de.robv.android.xposed.XposedHelpers;
 import de.robv.android.xposed.callbacks.XC_LoadPackage;
 
 /**
- * 游戏助手音乐卡片白名单扩展。
+ * 游戏助手音频接管白名单扩展。
  *
  * 逆向结论（com.oplus.games v10.13.6，classes7.dex）：
  * - MediaSessionHelper.obtainMediaWhiteNames（混淆名 o()，static ()Ljava/util/List;）
@@ -30,11 +30,11 @@ import de.robv.android.xposed.callbacks.XC_LoadPackage;
  * 键 muse996_music_packages（逗号分隔），hook 进程读它（读免权限）。
  * v0.04 XSharedPreferences、v0.05 ContentProvider 跨进程读均实测不通，已删。
  * 每次 o() 都现读不缓存；读到的名单和来源记日志（内容变了才记，防刷屏），
- * 在 LSPosed 日志里搜「游戏助手音乐卡片」可诊断。
+ * 在 LSPosed 日志里搜「游戏助手音频接管」可诊断。
  */
 public class MainHook implements IXposedHookLoadPackage {
 
-    private static final String TAG = "游戏助手音乐卡片";
+    private static final String TAG = "游戏助手音频接管";
     private static final String TARGET_PACKAGE = "com.oplus.games";
     private static final String HELPER_CLASS =
             "com.oplus.games.musicplayer.main.MediaSessionHelper";
