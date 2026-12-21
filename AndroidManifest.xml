@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.muse996.gameassistant.music"
-    android:versionCode="7"
-    android:versionName="0.07">
+    android:versionCode="18"
+    android:versionName="0.18">
     <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
     <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
-    <application android:label="游戏助手音乐卡片" android:icon="@drawable/ic_launcher" android:allowBackup="false">
+    <application android:label="游戏助手音频接管" android:allowBackup="false">
         <meta-data android:name="xposedmodule" android:value="true" />
         <meta-data android:name="xposeddescription" android:value="把名单内的应用加进游戏助手音乐卡片，默认番茄 Play 版和红果，可自己加包名" />
         <meta-data android:name="xposedminversion" android:value="82" />
